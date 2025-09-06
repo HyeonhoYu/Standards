@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Indiana Educator Standards — CAEP, REPA, ISTE, InTASC (Detailed)</title>
+<meta name="description" content="Detailed overview of CAEP, REPA, ISTE, and InTASC standards for Indiana educators with source links and comparisons." />
+<meta name="color-scheme" content="dark light">
+<style>
+  :root{
+    --bg:#0b1020; --fg:#e8ecf1; --muted:#a8b3c7; --card:#111831; --accent:#6ea8fe; --accent-2:#7ee787; --border:#24304f; --link:#90c2ff;
+  }
+  :root.light{
+    --bg:#f8fafc; --fg:#0f172a; --muted:#475569; --card:#ffffff; --accent:#1d4ed8; --accent-2:#059669; --border:#e2e8f0; --link:#1d4ed8;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0; font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji"; background:var(--bg); color:var(--fg)}
+  header{position:sticky; top:0; z-index:50; backdrop-filter:blur(8px); background:color-mix(in oklab,var(--bg) 85%, transparent); border-bottom:1px solid var(--border)}
+  .wrap{max-width:1200px; margin:0 auto; padding:1rem 1.25rem}
+  .brand{display:flex; gap:.75rem; align-items:center; font-weight:700}
+  .grid{display:grid; grid-template-columns: 300px 1fr; gap:1rem; align-items:start}
+  nav.toc{position:sticky; top:76px; max-height:calc(100dvh - 90px); overflow:auto; padding:.75rem; border:1px solid var(--border); border-radius:12px; background:var(--card)}
+  nav.toc h2{margin:.25rem 0 .5rem; font-size:.9rem; color:var(--muted); font-weight:600}
+  nav.toc a{display:block; padding:.42rem .55rem; border-radius:8px; color:var(--fg); text-decoration:none; border:1px solid transparent}
+  nav.toc a:hover{background: color-mix(in oklab, var(--card) 70%, var(--accent) 10%)}
+  nav.toc a.active{border-color:var(--accent); color:var(--link)}
+  .controls{display:flex; gap:.5rem; align-items:center; flex-wrap:wrap}
+  .btn{appearance:none; cursor:pointer; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--fg); padding:.5rem .75rem; font-weight:600; transition:.2s; box-shadow:0 1px 0 rgba(0,0,0,.04)}
+  .btn:hover{transform:translateY(-1px); border-color:var(--accent)}
+  input[type="search"]{width:100%; padding:.55rem .7rem; border-radius:10px; border:1px solid var(--border); background:var(--bg); color:var(--fg)}
+  .search{flex:1; min-width:260px}
+  main section{padding:1rem; background:var(--card); border:1px solid var(--border); border-radius:14px; margin-bottom:1rem}
+  h1{font-size:clamp(1.6rem, 1.1rem + 2vw, 2.4rem); margin:.25rem 0}
+  h2{font-size:1.3rem; margin:.2rem 0 .75rem}
+  h3{font-size:1.05rem; margin:1rem 0 .5rem}
+  p{margin:.5rem 0}
+  .lead{color:var(--muted); max-width:85ch}
+  .kicker{ text-transform:uppercase; letter-spacing:.12em; font-size:.72rem; color:var(--muted)}
+  .pill{display:inline-block; font-size:.75rem; padding:.15rem .55rem; border-radius:999px; border:1px solid var(--border); color:var(--muted)}
+  .badge{display:inline-block; padding:.25rem .5rem; border:1px solid var(--border); border-radius:999px; color:var(--muted); font-size:.75rem}
+  details{border:1px dashed var(--border); border-radius:12px; padding:.75rem; margin:.5rem 0; background:color-mix(in oklab,var(--card) 92%, #000 0%)}
+  summary{cursor:pointer; font-weight:700}
+  .compare{border:1px solid var(--border); border-radius:12px; overflow:auto; margin:.5rem 0 1rem; background:linear-gradient(180deg, color-mix(in oklab,var(--card) 98%, transparent), color-mix(in oklab,var(--card) 96%, transparent))}
+  table{width:100%; border-collapse:collapse; font-size:.95rem}
+  th,td{padding:.75rem; border-bottom:1px solid var(--border); vertical-align:top}
+  th{text-align:left; background:color-mix(in oklab,var(--card) 86%, transparent); font-weight:700}
+  tbody tr:hover{background:color-mix(in oklab,var(--card) 80%, transparent)}
+  .src-list a{color:var(--link); text-decoration:none}
+  .src-list li{margin:.15rem 0}
+  .callout{border-left:3px solid var(--accent); padding:.625rem .75rem; background:color-mix(in oklab,var(--card) 90%, transparent); border-radius:10px}
+  .share{display:flex; gap:.5rem; flex-wrap:wrap}
+  footer{color:var(--muted); text-align:center; padding:3rem 1rem}
+  @media (max-width: 960px){ .grid{grid-template-columns:1fr} nav.toc{position:static; max-height:none} }
+  @media print{ header,.controls,nav.toc,.share{display:none !important} body{background:#fff; color:#000} main section{break-inside:avoid; border:none; background:#fff; padding:0} a{color:#000; text-decoration:underline} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+    <div class="brand" aria-label="Site title">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4Z" stroke="currentColor" stroke-width="1.2"/></svg>
+      <div>
+        <div class="kicker">Indiana Educator Standards</div>
+        <div>CAEP • REPA • ISTE • InTASC — detailed guide</div>
+      </div>
+    </div>
+    <div class="controls">
+      <input id="q" class="search" type="search" placeholder="Quick find (e.g., assessment, clinical, leadership)…" aria-label="Filter sections" />
+      <button id="toggleTheme" class="btn" title="Toggle light/dark">Toggle theme</button>
+      <button id="expandAll" class="btn" title="Expand all">Expand all</button>
+      <button id="collapseAll" class="btn" title="Collapse all">Collapse all</button>
+      <button id="print" class="btn" title="Print / Save PDF">Print / PDF</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap grid">
+  <nav class="toc" aria-label="Table of contents">
+    <h2>On this page</h2>
+    <a href="#intro">Overview</a>
+    <a href="#caep">CAEP Standards</a>
+    <a href="#repa">REPA (Indiana Licensure)</a>
+    <a href="#iste">ISTE for Educators</a>
+    <a href="#intasc">InTASC Model Core</a>
+    <a href="#map">Crosswalk / Mapping</a>
+    <a href="#sources">Source Links</a>
+  </nav>
+
+  <main>
+    <section id="intro" tabindex="-1">
+      <h1>Standards that guide educator preparation and practice</h1>
+      <p class="lead">This single-file page gathers the major frameworks that Indiana educator preparation programs and P–12 teachers work with: <strong>CAEP</strong> (program accreditation), <strong>REPA</strong> (Indiana licensure expectations), <strong>ISTE</strong> (technology & digital learning), and <strong>InTASC</strong> (model core teaching standards). Use the quick find to jump to any term, or the mapping section to see how they align.</p>
+      <div class="callout"><strong>Pro tip:</strong> Press <kbd>Ctrl/⌘ + F</kbd> to search within the page, or use the search bar above to highlight matching sections automatically.</div>
+    </section>
+
+    <section id="caep" tabindex="-1">
+      <h2>CAEP Standards: The Mark of Excellence in Teacher Preparation</h2>
+      <p>CAEP accreditation indicates that an educator preparation program (EPP) meets research‑based, outcome‑oriented expectations. Below are the five core standards with common evidence examples you can link to in reports.</p>
+      <details open>
+        <summary><strong>Five Core Standards with typical evidence</strong></summary>
+        <h3>1. Content and Pedagogical Knowledge</h3>
+        <ul>
+          <li>Aligned program learning outcomes and curriculum maps</li>
+          <li>Key assessments (e.g., content tests, edTPA/PPAT rubrics) with validity evidence</li>
+          <li>Candidate performance data disaggregated by program and modality</li>
+        </ul>
+        <h3>2. Clinical Partnerships and Practice</h3>
+        <ul>
+          <li>Formal MOUs with partner districts, co‑developed clinical goals</li>
+          <li>Residency/field hours structure, calibrated mentor evaluations</li>
+          <li>Impact measures from clinical placements (P–12 outcomes where available)</li>
+        </ul>
+        <h3>3. Candidate Quality, Recruitment, and Selectivity</h3>
+        <ul>
+          <li>Diverse recruitment plans with yield metrics</li>
+          <li>Admission/retention thresholds, support & early alert systems</li>
+          <li>Transition points and decision rules documented in a QA handbook</li>
+        </ul>
+        <h3>4. Program Impact</h3>
+        <ul>
+          <li>Completer effectiveness (value‑added where available), employer satisfaction</li>
+          <li>Completer satisfaction and persistence in the profession</li>
+          <li>Case studies triangulating employer/completer/mentor evidence</li>
+        </ul>
+        <h3>5. Quality Assurance and Continuous Improvement</h3>
+        <ul>
+          <li>QA system with data calendar, dashboards, and closed‑loop actions</li>
+          <li>Stakeholder involvement (advisory boards, P–12 partners) in decisions</li>
+          <li>Documented improvement cycles tied to evidence</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="repa" tabindex="-1">
+      <h2>REPA (Indiana) — Licensure Standards</h2>
+      <p>Indiana’s <strong>Rules for Educator Preparation and Accountability (REPA)</strong> define the knowledge, skills, and dispositions expected for initial and advanced licensure. Programs align their outcomes and key assessments to these expectations.</p>
+      <details open>
+        <summary><strong>Core domains emphasized in REPA</strong></summary>
+        <ul>
+          <li><strong>Learner Development & Diversity</strong> — developmentally appropriate practice, culturally responsive pedagogy</li>
+          <li><strong>Learning Environments</strong> — positive climate, collaboration, self‑regulation supports</li>
+          <li><strong>Content Knowledge</strong> — depth in major, pedagogical content knowledge</li>
+          <li><strong>Instructional Practice</strong> — planning, differentiation, UDL, technology integration</li>
+          <li><strong>Assessment</strong> — formative & summative strategies, data literacy</li>
+          <li><strong>Professional Responsibility & Leadership</strong> — ethics, collaboration, advocacy</li>
+        </ul>
+      </details>
+      <details>
+        <summary><strong>Evidence ideas for program handbooks</strong></summary>
+        <ul>
+          <li>Course‑to‑standard alignment matrices and signature assignments</li>
+          <li>Field experience handbooks with performance indicators mapped to REPA</li>
+          <li>Dispositions instruments, remediation plans, and documentation templates</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="iste" tabindex="-1">
+      <h2>ISTE Standards for Educators — Teaching in the Digital Age</h2>
+      <p>The ISTE Educator standards frame how teachers learn, lead, and design with technology for equitable, student‑centered learning.</p>
+      <details open>
+        <summary><strong>The seven ISTE Educator roles (with examples)</strong></summary>
+        <ul>
+          <li><strong>Learner</strong> — micro‑credential plans; PLN participation artifacts</li>
+          <li><strong>Leader</strong> — school tech vision contributions; PD facilitation evidence</li>
+          <li><strong>Citizen</strong> — digital citizenship lessons; data privacy practices</li>
+          <li><strong>Collaborator</strong> — co‑teaching with tech; shared resource libraries</li>
+          <li><strong>Designer</strong> — UDL‑aligned tasks; accessibility checklists</li>
+          <li><strong>Facilitator</strong> — student‑driven projects; formative tech tools</li>
+          <li><strong>Analyst</strong> — data cycles; dashboard screenshots; student goal‑setting</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="intasc" tabindex="-1">
+      <h2>InTASC Model Core Teaching Standards</h2>
+      <p>InTASC articulates what effective teaching looks like across grade levels and subjects. Standards are grouped into four categories, with performance indicators programs can align to rubrics.</p>
+      <h3>The Learner and Learning</h3>
+      <ul>
+        <li><strong>1. Learner Development</strong> — design developmentally appropriate and challenging experiences</li>
+        <li><strong>2. Learning Differences</strong> — inclusive environments enabling each learner to meet high standards</li>
+        <li><strong>3. Learning Environments</strong> — collaborative, engaging, self‑motivating spaces</li>
+      </ul>
+      <h3>Content Knowledge</h3>
+      <ul>
+        <li><strong>4. Content Knowledge</strong> — central concepts, tools of inquiry, structures of the discipline</li>
+        <li><strong>5. Application of Content</strong> — connect concepts for critical thinking and problem solving</li>
+      </ul>
+      <h3>Instructional Practice</h3>
+      <ul>
+        <li><strong>6. Assessment</strong> — multiple methods; student self‑assessment</li>
+        <li><strong>7. Planning for Instruction</strong> — draw upon learners, community, and curriculum</li>
+        <li><strong>8. Instructional Strategies</strong> — varied strategies for deep understanding</li>
+      </ul>
+      <h3>Professional Responsibility</h3>
+      <ul>
+        <li><strong>9. Professional Learning & Ethical Practice</strong> — ongoing learning; reflection on impact</li>
+        <li><strong>10. Leadership & Collaboration</strong> — shared responsibility for growth; community engagement</li>
+      </ul>
+    </section>
+
+    <section id="map" tabindex="-1">
+      <h2>Crosswalk / Mapping</h2>
+      <div class="compare" role="region" aria-label="Crosswalk table">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Theme</th>
+              <th scope="col">CAEP</th>
+              <th scope="col">REPA</th>
+              <th scope="col">ISTE (Educators)</th>
+              <th scope="col">InTASC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Content & Pedagogy</th>
+              <td><span class="pill">Std 1</span></td>
+              <td><span class="pill">Content Knowledge</span></td>
+              <td><span class="pill">Designer</span> <span class="pill">Facilitator</span></td>
+              <td><span class="pill">4</span> <span class="pill">5</span> <span class="pill">8</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Clinical / Practice</th>
+              <td><span class="pill">Std 2</span></td>
+              <td><span class="pill">Instructional Practice</span></td>
+              <td><span class="pill">Collaborator</span></td>
+              <td><span class="pill">7</span> <span class="pill">8</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Assessment & Data</th>
+              <td><span class="pill">Std 4 (impact)</span> <span class="pill">Std 5 (QA)</span></td>
+              <td><span class="pill">Assessment</span></td>
+              <td><span class="pill">Analyst</span></td>
+              <td><span class="pill">6</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Equity & Inclusion</th>
+              <td><span class="pill">Std 1 (diverse learners)</span></td>
+              <td><span class="pill">Learner Dev & Diversity</span></td>
+              <td><span class="pill">Citizen</span> <span class="pill">Designer</span></td>
+              <td><span class="pill">2</span> <span class="pill">3</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Leadership & Growth</th>
+              <td><span class="pill">Std 5</span></td>
+              <td><span class="pill">Professional Responsibility</span></td>
+              <td><span class="pill">Leader</span> <span class="pill">Learner</span></td>
+              <td><span class="pill">9</span> <span class="pill">10</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead">Use this table to justify alignment in syllabi, assessment rubrics, and accreditation self‑study narratives.</p>
+    </section>
+
+    <section id="sources" tabindex="-1">
+      <h2>Source Links</h2>
+      <ul class="src-list">
+        <li><a href="https://caepnet.org/standards" target="_blank" rel="noopener">CAEP Standards (official)</a></li>
+        <li><a href="https://www.in.gov/doe/educators/educator-licensing/" target="_blank" rel="noopener">Indiana DOE — Educator Licensing / REPA</a></li>
+        <li><a href="https://www.iste.org/standards/iste-standards-for-educators" target="_blank" rel="noopener">ISTE Standards for Educators (official)</a></li>
+        <li><a href="https://ccsso.org/resource-library/intasc-model-core-teaching-standards-and-learning-progressions-teachers-10" target="_blank" rel="noopener">InTASC Model Core Teaching Standards (CCSSO)</a></li>
+      </ul>
+      <p class="lead">Link out to the official pages above when citing or verifying language in program documents.</p>
+    </section>
+
+    
+
+    <footer>
+      <p>© <span id="year"></span> Indiana Educator Standards — detailed single‑file page for quick reference and sharing.</p>
+    </footer>
+  </main>
+</div>
+
+<script>
+  const root=document.documentElement;
+  const saved=localStorage.getItem('theme');
+  if(saved==='light') root.classList.add('light');
+  document.getElementById('toggleTheme').addEventListener('click',()=>{
+    root.classList.toggle('light');
+    localStorage.setItem('theme', root.classList.contains('light') ? 'light' : 'dark');
+  });
+  const allDetails=()=>Array.from(document.querySelectorAll('details'));
+  document.getElementById('expandAll').addEventListener('click',()=>allDetails().forEach(d=>d.open=true));
+  document.getElementById('collapseAll').addEventListener('click',()=>allDetails().forEach(d=>d.open=false));
+  document.getElementById('print').addEventListener('click',()=>window.print());
+  const q=document.getElementById('q');
+  q.addEventListener('input',()=>{
+    const term=q.value.trim().toLowerCase();
+    document.querySelectorAll('section').forEach(sec=>{
+      sec.style.outline=''; sec.style.background=getComputedStyle(document.body).getPropertyValue('--card');
+      if(!term) return;
+      const txt=sec.textContent.toLowerCase();
+      if(txt.includes(term)){
+        sec.style.outline=`2px solid ${getComputedStyle(document.body).getPropertyValue('--accent')}`;
+        sec.scrollIntoView({behavior:'smooth', block:'nearest'});
+      }
+    });
+  });
+  const tocLinks=Array.from(document.querySelectorAll('nav.toc a'));
+  const sections=tocLinks.map(a=>document.querySelector(a.getAttribute('href')));
+  const observer=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        const id='#'+e.target.id;
+        tocLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href')===id));
+      }
+    });
+  },{rootMargin:'-40% 0px -55% 0px', threshold:[0,1]});
+  sections.forEach(s=>s&&observer.observe(s));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  // Share helpers
+  document.getElementById('copy').addEventListener('click', async()=>{
+    const html = document.documentElement.outerHTML;
+    try{ await navigator.clipboard.writeText(html); alert('HTML copied to clipboard!'); }
+    catch(e){ alert('Copy failed. On iOS/Safari, long‑press to select & copy.'); }
+  });
+  document.getElementById('download').addEventListener('click',()=>{
+    const blob=new Blob([document.documentElement.outerHTML], {type:'text/html'});
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a'); a.href=url; a.download='index.html'; a.click();
+    setTimeout(()=>URL.revokeObjectURL(url), 1000);
+  });
+  document.getElementById('openprint').addEventListener('click',()=>window.print());
+</script>
+</body>
+</html>
